@@ -1,6 +1,9 @@
 name: unzip-site
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['emfocobahia-site.zip']
 permissions:
   contents: write
 jobs:
