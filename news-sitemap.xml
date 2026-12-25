@@ -1,651 +1,659 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.google.com/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://emfocobahia.com.br/materia/ze-vitor-vitoria-radar-internacional.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Zé Vitor, do Vitória, entra no radar do Internacional para 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/vitoria-da-conquista-quarto-caso-mpox-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Vitória da Conquista confirma quarto caso de mpox em 2026; paciente está curada</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/temporais-oeste-sao-francisco-natal-inema.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Natal com risco de temporais e granizo no Oeste e no São Francisco, prevê Inema</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/santo-estevao-167-vagas-selecao-inscricoes.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Santo Estêvão abre seleção com 167 vagas; inscrições vão até 3 de janeiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/prf-fiscalizacao-natal-ano-novo-bahia-514-mortes.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>PRF reforça fiscalização nas estradas da Bahia no Natal e no Ano-Novo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-ivete-sangalo-ceia-natal-familia.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Ivete Sangalo celebra o Natal em família em Praia do Forte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-embasa-operacao-verao-agua.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Embasa reforça abastecimento de água em Praia do Forte para o verão</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-chuva-litoral-norte-ate-domingo.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Litoral Norte pode ter chuva até domingo (27), prevê o Inema</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/passagem-transporte-alternativo-mata-de-sao-joao-dias-davila-camacari.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Passagem do transporte alternativo de Mata de São João para Dias d'Ávila sobe para R$ 8 em janeiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/parque-uniao-conceicao-do-coite.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Parque União: a diversão itinerante que atravessa gerações no Sisal e agora está em Conceição do Coité</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/paripe-area-restrita-reduzida-inema-acordo.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Inema reduz área restrita na Praia de São Tomé de Paripe; acordo prevê R$ 24 milhões a famílias</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/missas-natal-serrinha-coite-feira-horarios.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Missas de Natal hoje: veja os horários em Serrinha, Coité, Feira e Alagoinhas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/metro-salvador-funcionamento-normal-natal.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Metrô de Salvador funciona normalmente neste Natal, das 5h à meia-noite</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/jair-lopes-loteamentos-serrinha.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Jair Lopes: o empresário que transformou loteamentos em sonho de moradia em Serrinha</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/himalaia-locacao-equipamentos-serrinha.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Himalaia Locação: há mais de 15 anos equipando obras em Serrinha e região</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/grupo-guanabara-posto-serrinha.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Grupo Guanabara: de um posto na BR-116 a uma rede que abastece o Sisal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/fazenda-pratinha.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Fazenda Pratinha anuncia entrada de R$ 110 na alta temporada da Chapada Diamantina</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/faresi-historia-medicina-pioneira-sisal.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>FARESI: a faculdade que nasceu no Sisal e trouxe a Medicina para Conceição do Coité</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/coite-policiais-bicicleta-menino-natal.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Em Coité, policiais compram bicicleta nova para menino que teve a dele furtada no Natal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/bandeira-verde-janeiro-conta-luz-sem-extra.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Conta de luz começa 2027 sem taxa extra: Aneel mantém bandeira verde em janeiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/almar-taipu-de-fora-28-apartamentos-peninsula-marau.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>AL'MAR Taipu de Fora: 28 apartamentos a poucos passos das piscinas naturais da Península de Maraú</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/alexandre-rossi-praia-do-forte-turismo-mata-de-sao-joao.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Conheça a história de Alexandre Rossi, o homem que ajudou a colocar Praia do Forte no mapa do turismo brasileiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/ailton-pimentel-radialista-portal-noticias-serrinha.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>Conheça a história de Aílton Pimentel, o radialista que virou portal de notícias em Serrinha</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/acquashow-parque-aquatico-conceicao-do-coite.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>AcquaShow: o parque aquático de Conceição do Coité que virou destino do Sisal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/abelha-jatai-morango-pesquisa-embrapa.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-25T00:00:00-03:00</news:publication_date>
-      <news:title>A abelha jataí faz o morango ficar maior, mais bonito e durar mais, mostra pesquisa da Embrapa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/vitoria-transfer-ban-criciuma.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Vitória tem 10 dias úteis para pagar dívida ao Criciúma e evitar transfer ban</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/virada-salvador-5-mil-policiais.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Virada Salvador terá mais de 5 mil policiais e bombeiros na Boca do Rio</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/prf-restricao-carga-natal-ano-novo.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>PRF restringe carretas pesadas nas BRs da Bahia a partir de hoje (24), às 16h</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-reveillon-publico-praca-igreja.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Praia do Forte terá Réveillon público na Praça da Igreja, com Meninos da Vila</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-ponto-facultativo-natal-ano-novo.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Mata de São João decreta ponto facultativo em 24 e 31 de dezembro; PA de Praia do Forte funciona</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-ivete-sangalo-treino-natal.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Ivete Sangalo reúne família para treino na véspera de Natal em Praia do Forte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-cesar-tralli-56-anos.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>César Tralli celebra 56 anos em Praia do Forte ao lado de Ticiane Pinheiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/onda-calor-204-cidades-bahia.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Onda de calor: 204 cidades da Bahia em alerta vermelho até segunda (28)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/nova-rodoviaria-380-mil-passageiros.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Nova Rodoviária de Salvador prevê 380 mil passageiros no fim de ano</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/lua-grece-china.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>De Serrinha para a China: modelo Lua Grece vai encarar as passarelas de Hangzhou</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/janinne-surdocega-mestra-america-latina.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Baiana é a primeira pessoa surdocega congênita total a concluir mestrado na América Latina</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/hemoba-estoque-critico-natal.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Hemoba está com estoque crítico e pede doação de sangue neste Natal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/feminicidio-sara-lencois.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Suspeito de feminicídio em Lençóis é preso em Andaraí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/embasa-agua-litoral-norte-verao.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Embasa reforça abastecimento de água no Litoral Norte para o verão</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/dom-sergio-vigilia-natal-salvador.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Dom Sergio preside Vigília de Natal hoje em Salvador antes de ir para São Paulo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/cozinha-comunitaria-irara-200-familias.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Irará inaugura cozinha comunitária para atender 200 famílias</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/caches-natal-encantado-feira.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-24T00:00:00-03:00</news:publication_date>
-      <news:title>Natal Encantado de Feira: cachês dos shows passam de R$ 2 milhões</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/shopping-bahia-plantao-natal.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Natal em Salvador: Shopping da Bahia abre plantão de 32 horas nesta quarta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-tartarugas-tamar.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Berçário das tartarugas: Praia do Forte abriga base do Projeto Tamar desde 1982</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-reveillon-castelo-quatro-noites.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Réveillon Praia do Forte terá quatro noites no Castelo Garcia d'Ávila</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-reserva-sapiranga.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>600 hectares de Mata Atlântica: a Reserva Sapiranga, a poucos km da vila</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-piscinas-naturais.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Piscinas naturais do Papa-Gente e do Lord só aparecem na maré baixa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-parque-klaus-peters.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Mais de 180 espécies de aves no Parque Klaus Peters, em Praia do Forte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-nao-e-cidade.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Praia do Forte não é uma cidade: é distrito de Mata de São João</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-igreja-sao-francisco.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>A igrejinha dos pescadores: Capela de São Francisco de Assis, de 1900</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-hiperideal-natal-reveillon.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Hiperideal de Praia do Forte abre no Natal e no Ano-Novo, das 8h às 14h</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-farol.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Um farol de 25 metros: o Farol Garcia d'Ávila, reconstruído em 1971</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-costa-dos-coqueiros.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Por que Costa dos Coqueiros? A origem do nome do litoral de Praia do Forte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-corrida-rustica-27-dezembro.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>21ª Corrida Rústica de Praia do Forte acontece domingo, 27 de dezembro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-clube-bar-aperol-verao.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Clube Bar leva carrinho de Aperol Spritz à Vila de Praia do Forte no verão</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-castelo-garcia-davila.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>O forte que deu nome a Praia do Forte: Castelo Garcia d'Ávila, de 1551</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-banho-proprio-verao.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Praia do Forte está própria para banho no início do verão, aponta Inema</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/praia-do-forte-baleias-jubarte.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Baleias no quintal de casa: jubartes visitam Praia do Forte de julho a outubro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/policia-federal-delegacia-feira.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Polícia Federal inaugura delegacia em Feira e passa a atender 95 municípios</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/plaza-bahia-busca-vida-hotel.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>A poucos minutos do aeroporto e no caminho das praias mais bonitas do Litoral Norte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/paripe-substancia-escura-mar.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Homem é filmado jogando substância escura no mar em praia interditada de Salvador</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/paripe-ligacao-irregular-energia.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>31 comércios são flagrados com ligação irregular de energia em Paripe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/operacao-macula-22-presos.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Operação Mácula fecha com 22 presos, entre eles 13 PMs da ativa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/neto-mascarenhas-instituto-mais-visao.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Neto Mascarenhas marca presença na confraternização do Instituto Mais Visão em Feira de Santana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/neto-mascarenhas-area-75.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Neto Mascarenhas faz participação especial no Área 75 Rock Beer Pub</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/natal-centro-historico.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Natal no Centro Histórico: Casa do Papai Noel vai até dia 24</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/loteamento-serrinha-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Burburinhos apontam loteamento estilo Alphaville em Serrinha para 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/junior-mascarenhas-instituto-mais-visao.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Empresário Junior Mascarenhas participa da confraternização do Instituto Mais Visão em Feira de Santana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/jorge-vercillo-nao-posso-me-calar.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>“Não posso me calar”: Jorge Vercillo conta como posicionamento mudou seu público</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/jeronimo-carnaval-mpox.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Jerônimo descarta cancelar o Carnaval por causa da mpox</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/gripario-serrinha-208-atendimentos.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Gripário de Serrinha faz 208 atendimentos em uma semana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/flor-seu-jorge-ep-amor-fati.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Flor lança o EP “Amor Fati” e abre nova fase da carreira</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/feira-981-vagas-emprego.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Feira tem 981 vagas de emprego; 800 são para contratação imediata</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/desenrola-gas-do-povo.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Desenrola 3.0 e Gás do Povo por mais 5 anos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/congresso-veto-cidades-bahia.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Congresso derruba veto e 384 cidades baianas ganham fôlego nos repasses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/concurso-serrinha-286-vagas.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Concurso da Prefeitura de Serrinha tem edital com 286 vagas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/cgu-demite-auditor.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>CGU demite auditor federal após agressões no Distrito Federal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/baiana-ibotirama-bolsa-eua.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Baiana de 17 anos ganha bolsa de R$ 2,3 milhões para estudar nos EUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/bahia-wagner-leonardo.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Bahia avança por Wagner Leonardo, ex-capitão do Vitória</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/bahia-bruno-gomes-inter.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Bahia encaminha contratação de Bruno Gomes, do Inter</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://emfocobahia.com.br/materia/baba-beneficente-serrinha.html</loc>
-    <news:news>
-      <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-      <news:publication_date>2026-12-23T00:00:00-03:00</news:publication_date>
-      <news:title>Baba beneficente reúne futebol e solidariedade dia 27 no Marianão</news:title>
-    </news:news>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+<url>
+<loc>https://emfocobahia.com.br/materia/ze-vitor-vitoria-radar-internacional.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Zé Vitor, do Vitória, entra no radar do Internacional para 2027</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/vitoria-da-conquista-quarto-caso-mpox-2026.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Vitória da Conquista confirma quarto caso de mpox em 2026; paciente está curada</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/temporais-oeste-sao-francisco-natal-inema.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Natal com risco de temporais e granizo no Oeste e no São Francisco, prevê Inema</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/santo-estevao-167-vagas-selecao-inscricoes.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Santo Estêvão abre seleção com 167 vagas; inscrições vão até 3 de janeiro</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/prf-fiscalizacao-natal-ano-novo-bahia-514-mortes.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>PRF reforça fiscalização nas estradas da Bahia no Natal e no Ano-Novo</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-ivete-sangalo-ceia-natal-familia.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Ivete Sangalo celebra o Natal em família em Praia do Forte</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-embasa-operacao-verao-agua.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Embasa reforça abastecimento de água em Praia do Forte para o verão</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-chuva-litoral-norte-ate-domingo.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Litoral Norte pode ter chuva até domingo (27), prevê o Inema</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/passagem-transporte-alternativo-mata-de-sao-joao-dias-davila-camacari.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Passagem do transporte alternativo de Mata de São João para Dias d'Ávila sobe para R$ 8 em janeiro</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/parque-uniao-conceicao-do-coite.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Parque União: a diversão itinerante que atravessa gerações no Sisal e agora está em Conceição do Coité</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/paripe-area-restrita-reduzida-inema-acordo.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Inema reduz área restrita na Praia de São Tomé de Paripe; acordo prevê R$ 24 milhões a famílias</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/padre-julio-lancellotti-natal-pessoas-situacao-rua-sao-paulo.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Padre Júlio celebra Natal ao lado de pessoas em situação de rua</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/missas-natal-serrinha-coite-feira-horarios.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Missas de Natal hoje: veja os horários em Serrinha, Coité, Feira e Alagoinhas</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/metro-salvador-funcionamento-normal-natal.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Metrô de Salvador funciona normalmente neste Natal, das 5h à meia-noite</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/jair-lopes-loteamentos-serrinha.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Jair Lopes: o empresário que transformou loteamentos em sonho de moradia em Serrinha</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/himalaia-locacao-equipamentos-serrinha.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Himalaia Locação: há mais de 15 anos equipando obras em Serrinha e região</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/grupo-guanabara-posto-serrinha.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Grupo Guanabara: de um posto na BR-116 a uma rede que abastece o Sisal</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/fazenda-pratinha.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Fazenda Pratinha anuncia entrada de R$ 110 na alta temporada da Chapada Diamantina</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/faresi-historia-medicina-pioneira-sisal.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>FARESI: a faculdade que nasceu no Sisal e trouxe a Medicina para Conceição do Coité</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/coite-policiais-bicicleta-menino-natal.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Em Coité, policiais compram bicicleta nova para menino que teve a dele furtada no Natal</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/bandeira-verde-janeiro-conta-luz-sem-extra.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Conta de luz começa 2027 sem taxa extra: Aneel mantém bandeira verde em janeiro</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/almar-taipu-de-fora-28-apartamentos-peninsula-marau.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>AL'MAR Taipu de Fora: 28 apartamentos a poucos passos das piscinas naturais da Península de Maraú</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/alexandre-rossi-praia-do-forte-turismo-mata-de-sao-joao.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Conheça a história de Alexandre Rossi, o homem que ajudou a colocar Praia do Forte no mapa do turismo brasileiro</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/ailton-pimentel-radialista-portal-noticias-serrinha.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Conheça a história de Aílton Pimentel, o radialista que virou portal de notícias em Serrinha</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/acquashow-parque-aquatico-conceicao-do-coite.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>AcquaShow: o parque aquático de Conceição do Coité que virou destino do Sisal</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/abelha-jatai-morango-pesquisa-embrapa.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>A abelha jataí faz o morango ficar maior, mais bonito e durar mais, mostra pesquisa da Embrapa</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/vitoria-transfer-ban-criciuma.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Vitória tem 10 dias úteis para pagar dívida ao Criciúma e evitar transfer ban</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/virada-salvador-5-mil-policiais.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Virada Salvador terá mais de 5 mil policiais e bombeiros na Boca do Rio</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/prf-restricao-carga-natal-ano-novo.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>PRF restringe carretas pesadas nas BRs da Bahia a partir de hoje (24), às 16h</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-reveillon-publico-praca-igreja.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Praia do Forte terá Réveillon público na Praça da Igreja, com Meninos da Vila</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-ponto-facultativo-natal-ano-novo.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Mata de São João decreta ponto facultativo em 24 e 31 de dezembro; PA de Praia do Forte funciona</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-ivete-sangalo-treino-natal.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Ivete Sangalo reúne família para treino na véspera de Natal em Praia do Forte</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-cesar-tralli-56-anos.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>César Tralli celebra 56 anos em Praia do Forte ao lado de Ticiane Pinheiro</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/onda-calor-204-cidades-bahia.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Onda de calor: 204 cidades da Bahia em alerta vermelho até segunda (28)</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/nova-rodoviaria-380-mil-passageiros.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Nova Rodoviária de Salvador prevê 380 mil passageiros no fim de ano</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/lua-grece-china.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>De Serrinha para a China: modelo Lua Grece vai encarar as passarelas de Hangzhou</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/janinne-surdocega-mestra-america-latina.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Baiana é a primeira pessoa surdocega congênita total a concluir mestrado na América Latina</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/hemoba-estoque-critico-natal.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Hemoba está com estoque crítico e pede doação de sangue neste Natal</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/feminicidio-sara-lencois.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Suspeito de feminicídio em Lençóis é preso em Andaraí</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/embasa-agua-litoral-norte-verao.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Embasa reforça abastecimento de água no Litoral Norte para o verão</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/dom-sergio-vigilia-natal-salvador.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Dom Sergio preside Vigília de Natal hoje em Salvador antes de ir para São Paulo</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/cozinha-comunitaria-irara-200-familias.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Irará inaugura cozinha comunitária para atender 200 famílias</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/caches-natal-encantado-feira.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-24</news:publication_date>
+<news:title>Natal Encantado de Feira: cachês dos shows passam de R$ 2 milhões</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/shopping-bahia-plantao-natal.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Natal em Salvador: Shopping da Bahia abre plantão de 32 horas nesta quarta</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-tartarugas-tamar.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Berçário das tartarugas: Praia do Forte abriga base do Projeto Tamar desde 1982</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-reveillon-castelo-quatro-noites.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Réveillon Praia do Forte terá quatro noites no Castelo Garcia d'Ávila</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-reserva-sapiranga.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>600 hectares de Mata Atlântica: a Reserva Sapiranga, a poucos km da vila</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-piscinas-naturais.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Piscinas naturais do Papa-Gente e do Lord só aparecem na maré baixa</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-parque-klaus-peters.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Mais de 180 espécies de aves no Parque Klaus Peters, em Praia do Forte</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-nao-e-cidade.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Praia do Forte não é uma cidade: é distrito de Mata de São João</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-igreja-sao-francisco.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>A igrejinha dos pescadores: Capela de São Francisco de Assis, de 1900</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-hiperideal-natal-reveillon.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Hiperideal de Praia do Forte abre no Natal e no Ano-Novo, das 8h às 14h</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-farol.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Um farol de 25 metros: o Farol Garcia d'Ávila, reconstruído em 1971</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-costa-dos-coqueiros.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Por que Costa dos Coqueiros? A origem do nome do litoral de Praia do Forte</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-corrida-rustica-27-dezembro.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>21ª Corrida Rústica de Praia do Forte acontece domingo, 27 de dezembro</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-clube-bar-aperol-verao.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Clube Bar leva carrinho de Aperol Spritz à Vila de Praia do Forte no verão</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-castelo-garcia-davila.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>O forte que deu nome a Praia do Forte: Castelo Garcia d'Ávila, de 1551</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-banho-proprio-verao.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Praia do Forte está própria para banho no início do verão, aponta Inema</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/praia-do-forte-baleias-jubarte.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Baleias no quintal de casa: jubartes visitam Praia do Forte de julho a outubro</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/policia-federal-delegacia-feira.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Polícia Federal inaugura delegacia em Feira e passa a atender 95 municípios</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/plaza-bahia-busca-vida-hotel.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>A poucos minutos do aeroporto e no caminho das praias mais bonitas do Litoral Norte</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/paripe-substancia-escura-mar.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Homem é filmado jogando substância escura no mar em praia interditada de Salvador</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/paripe-ligacao-irregular-energia.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>31 comércios são flagrados com ligação irregular de energia em Paripe</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/operacao-macula-22-presos.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Operação Mácula fecha com 22 presos, entre eles 13 PMs da ativa</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/neto-mascarenhas-instituto-mais-visao.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Neto Mascarenhas marca presença na confraternização do Instituto Mais Visão em Feira de Santana</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/neto-mascarenhas-area-75.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Neto Mascarenhas faz participação especial no Área 75 Rock Beer Pub</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/natal-centro-historico.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Natal no Centro Histórico: Casa do Papai Noel vai até dia 24</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/loteamento-serrinha-2027.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Burburinhos apontam loteamento estilo Alphaville em Serrinha para 2027</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/junior-mascarenhas-instituto-mais-visao.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Empresário Junior Mascarenhas participa da confraternização do Instituto Mais Visão em Feira de Santana</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/jorge-vercillo-nao-posso-me-calar.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>“Não posso me calar”: Jorge Vercillo conta como posicionamento mudou seu público</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/jeronimo-carnaval-mpox.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Jerônimo descarta cancelar o Carnaval por causa da mpox</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/gripario-serrinha-208-atendimentos.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Gripário de Serrinha faz 208 atendimentos em uma semana</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/flor-seu-jorge-ep-amor-fati.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Flor lança o EP “Amor Fati” e abre nova fase da carreira</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/feira-981-vagas-emprego.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Feira tem 981 vagas de emprego; 800 são para contratação imediata</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/desenrola-gas-do-povo.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Desenrola 3.0 e Gás do Povo por mais 5 anos</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/congresso-veto-cidades-bahia.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Congresso derruba veto e 384 cidades baianas ganham fôlego nos repasses</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/concurso-serrinha-286-vagas.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Concurso da Prefeitura de Serrinha tem edital com 286 vagas</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/cgu-demite-auditor.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>CGU demite auditor federal após agressões no Distrito Federal</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/baiana-ibotirama-bolsa-eua.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Baiana de 17 anos ganha bolsa de R$ 2,3 milhões para estudar nos EUA</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/bahia-wagner-leonardo.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Bahia avança por Wagner Leonardo, ex-capitão do Vitória</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/bahia-bruno-gomes-inter.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Bahia encaminha contratação de Bruno Gomes, do Inter</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/baba-beneficente-serrinha.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-23</news:publication_date>
+<news:title>Baba beneficente reúne futebol e solidariedade dia 27 no Marianão</news:title>
+</news:news>
+</url>
 </urlset>
