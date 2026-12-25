@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://emfocobahia.com.br/materia/parque-uniao-conceicao-do-coite.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Parque União: a diversão itinerante que atravessa gerações no Sisal e agora está em Conceição do Coité</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://emfocobahia.com.br/materia/himalaia-locacao-equipamentos-serrinha.html</loc>
 <news:news>
 <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
@@ -9,11 +17,27 @@
 </news:news>
 </url>
 <url>
+<loc>https://emfocobahia.com.br/materia/fazenda-pratinha.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Fazenda Pratinha anuncia entrada de R$ 110 na alta temporada da Chapada Diamantina</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://emfocobahia.com.br/materia/faresi-historia-medicina-pioneira-sisal.html</loc>
 <news:news>
 <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
 <news:publication_date>2026-12-25</news:publication_date>
 <news:title>FARESI: a faculdade que nasceu no Sisal e trouxe a Medicina para Conceição do Coité</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://emfocobahia.com.br/materia/essencial-centro-medico-serrinha.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-25</news:publication_date>
+<news:title>Essencial Centro Médico: consultas, exames e cuidado completo em Serrinha</news:title>
 </news:news>
 </url>
 <url>
@@ -86,14 +110,6 @@
 <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
 <news:publication_date>2026-12-24</news:publication_date>
 <news:title>Nova Rodoviária de Salvador prevê 380 mil passageiros no fim de ano</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://emfocobahia.com.br/materia/fazenda-pratinha.html</loc>
-<news:news>
-<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
-<news:publication_date>2026-12-25</news:publication_date>
-<news:title>Fazenda Pratinha anuncia entrada de R$ 110 na alta temporada da Chapada Diamantina</news:title>
 </news:news>
 </url>
 <url>
