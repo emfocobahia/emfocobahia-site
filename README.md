@@ -5,7 +5,7 @@ Protótipo estático navegável em `index.html`, com 15 matérias reais do porta
 Esporte, Feira de Santana, Saúde, Interior, Serviço), página de matéria com foto,
 crédito, fonte e hashtags, espaços de anúncio reservados (topo, entre matérias,
 lateral 300×250 e dentro da matéria) e páginas Sobre, Contato/Envie sua pauta
-(WhatsApp (71) 98155-5378), Anuncie, Política de privacidade (com cláusula de
+(e-mail diretoria@emfocobahia.com.br), Anuncie, Política de privacidade (com cláusula de
 cookies/AdSense/LGPD) e Termos de uso. Inclui `ads.txt` (placeholder),
 `robots.txt` e `sitemap.xml`.
 
