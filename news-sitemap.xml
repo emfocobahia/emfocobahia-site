@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://emfocobahia.com.br/materia/quincas-cafe-vale-do-capao-cafes-especiais.html</loc>
+<news:news>
+<news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
+<news:publication_date>2026-12-30T18:52:00-03:00</news:publication_date>
+<news:title>Quinca's encanta com cafés especiais e doces artesanais no Vale do Capão</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://emfocobahia.com.br/materia/cavalgada-vale-do-capao-nova-edicao-2027.html</loc>
 <news:news>
 <news:publication><news:name>Em Foco Bahia</news:name><news:language>pt</news:language></news:publication>
